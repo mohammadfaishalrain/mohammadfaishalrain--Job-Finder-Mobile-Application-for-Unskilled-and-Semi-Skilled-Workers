@@ -1047,7 +1047,7 @@ Built with:
 
 Repository:
 
-https://github.com/Ranjanravi07/Job-Finder-Mobile-Application-for-Unskilled-and-Semi-Skilled-Workers-
+https://github.com/mohammadfaishalrain/Job-Finder-Mobile-Application-for-Unskilled-and-Semi-Skilled-Workers-
 
 ---
 
@@ -1088,6 +1088,6 @@ The long-term goal is to create a simple, accessible, and reliable digital emplo
 
 ### Contact
 
-- **Email:** sahranjanravi@gmail.com
-- **GitHub:** https://github.com/Ranjanravi07
-- **LinkedIn:** www.linkedin.com/in/ravi-ranjansah
+- **Email:** mohammadfaishal112@gmail.com
+- **GitHub:** https://github.com/mohammadfaishalrain
+- **LinkedIn:** www.linkedin.com/in/MohammadFaishalRain
