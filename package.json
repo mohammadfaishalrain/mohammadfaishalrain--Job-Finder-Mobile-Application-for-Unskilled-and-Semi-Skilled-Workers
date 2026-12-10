@@ -1,0 +1,14 @@
+{
+  "name": "job-finder-workspace",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm --prefix job-finder-mobile-application install && npm --prefix admin-dashboard install && npm --prefix job-finder-mobile-application/backend-server install",
+    "dev": "npm --prefix job-finder-mobile-application run dev",
+    "build": "npm --prefix job-finder-mobile-application run build",
+    "start": "npm --prefix job-finder-mobile-application run start",
+    "lint": "npm --prefix job-finder-mobile-application run lint",
+    "admin:dev": "npm --prefix admin-dashboard run dev",
+    "admin:build": "npm --prefix admin-dashboard run build",
+    "backend:start": "npm --prefix job-finder-mobile-application/backend-server start"
+  }
+}
