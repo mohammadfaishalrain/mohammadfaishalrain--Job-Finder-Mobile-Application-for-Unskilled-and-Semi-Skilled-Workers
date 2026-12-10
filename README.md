@@ -1,4 +1,15 @@
 # Job Finder Mobile Application for Unskilled and Semi-Skilled Workers
+A Sixth Semester BEIT Academic Project (1 Credit Hour) titled **"Job Finder Mobile Application for Unskilled and Semi-Skilled Workers."** The project aims to develop a platform that connects unskilled and semi-skilled workers with potential employers, making job opportunities more accessible and simplifying the job-search process.
+
+**Project Type:** 6th Semester Academic Project  
+**Credit Hour:** 1  
+**Team Name:** Job Finder Project Team
+
+**Team Members:**
+1. Raviranjan Kumar Sah
+2. Abdul Wahab
+3. Ajay Kumar Sah
+4. Mohammad Faishal Rain
 
 A mobile job-finding platform designed to connect **unskilled and semi-skilled workers with employers in Nepal**.
 
