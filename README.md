@@ -1059,7 +1059,7 @@ The long-term goal is to create a simple, accessible, and reliable digital emplo
 
 ## 👨‍💻 Author
 
-**Ravi Ranjan Sah**
+**Group project**
 
 **Role:** Full-Stack Mobile Application Developer
 
